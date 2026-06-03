@@ -1,0 +1,32 @@
+{
+  "courts": [
+    {
+      "type": "District Court",
+      "level": 1,
+      "jurisdiction": "All civil and criminal cases within the district",
+      "appeal_to": "High Court",
+      "jurisdiction_limit": "₹1 crore+"
+    },
+    {
+      "type": "High Court",
+      "level": 2,
+      "jurisdiction": "Appellate and revisional jurisdiction",
+      "appeal_to": "Supreme Court",
+      "jurisdiction_limit": "₹1 crore+"
+    },
+    {
+      "type": "Lok Adalat",
+      "level": 1,
+      "jurisdiction": "Minor civil disputes, consumer cases",
+      "appeal_to": "District Court",
+      "jurisdiction_limit": "₹10 lakhs"
+    },
+    {
+      "type": "Small Causes Court",
+      "level": 1,
+      "jurisdiction": "Minor civil disputes in metro cities",
+      "appeal_to": "High Court",
+      "jurisdiction_limit": "₹10 lakhs"
+    }
+  ]
+}

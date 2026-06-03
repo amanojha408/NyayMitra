@@ -1,0 +1,58 @@
+{
+  "acts": [
+    {
+      "code": "ipc",
+      "name": "Indian Penal Code, 1860",
+      "year": 1860,
+      "chapters": 45,
+      "sections": 511,
+      "applicable_sections": {
+        "theft": [379, 380, 381],
+        "criminal_intimidation": [503, 504, 506],
+        "harassment": [294, 509],
+        "wrongful_restraint": [341, 342]
+      }
+    },
+    {
+      "code": "cpc",
+      "name": "Code of Civil Procedure, 1908",
+      "year": 1908,
+      "sections": 629,
+      "applicable_sections": {
+        "eviction": [113],
+        "property_disputes": [42, 47],
+        "recovery": [48]
+      }
+    },
+    {
+      "code": "crpc",
+      "name": "Code of Criminal Procedure, 1973",
+      "year": 1973,
+      "sections": 565,
+      "applicable_sections": {
+        "bail": [436, 437, 438, 439],
+        "arrest": [41, 42]
+      }
+    },
+    {
+      "code": "powa",
+      "name": "Payment of Wages Act, 1936",
+      "year": 1936,
+      "sections": 31,
+      "applicable_sections": {
+        "wage_deductions": [8, 9],
+        "payment_timing": [4, 5]
+      }
+    },
+    {
+      "code": "rca",
+      "name": "Rent Control Act (State-specific)",
+      "year": "varies",
+      "note": "Different states have different Rent Control Acts",
+      "common_sections": {
+        "eviction": [21, 22, 25],
+        "notice_period": 30
+      }
+    }
+  ]
+}

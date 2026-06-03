@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node (for mobile web)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Flutter
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/pubspec.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.pytest_cache/
+.coverage
+
+# Temp files
+*.tmp
+temp/
+tmp/
+
+# Redis
+dump.rdb
+
+# Docker
+docker-compose.override.yml
+
+# Build artifacts
+build/
+dist/
+*.whl
+
+# API Keys and secrets
+secrets/
+.secrets/
+keys/
